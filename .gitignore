@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+venv/
+env/
+.env
+
+# Database
+*.db
+
+# Uploads (user-generated)
+backend/uploads/
+
+# Model files (too large for GitHub — download separately)
+backend/model/*.h5
+backend/model/*.keras
+backend/model/*.pt
+backend/model/*.pth
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+implementation_plan.md

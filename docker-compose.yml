@@ -1,0 +1,13 @@
+version: "3.8"
+
+services:
+  pneumoscan:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./backend/model:/app/backend/model
+    environment:
+      - MODEL_PATH=/app/backend/model/final_pneumonia_model.h5
+      - PORT=5000
+    restart: unless-stopped
